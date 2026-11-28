@@ -14,7 +14,7 @@ O objetivo foi desenvolver uma solução capaz de automatizar essas atividades, 
 
 ## Funcionalidades do projeto corporativo
 
-- Automação de consultas ao BI utilizando Python e Playwright.
+- Automação de consultas ao BI da empresa utilizando Python e Playwright.
 - Coleta, tratamento e atualização periódica de informações.
 - Monitoramento de demandas, situações e prazos contratuais.
 - Aplicação de regras de negócio conforme diferentes cenários operacionais.
@@ -58,7 +58,7 @@ A disponibilidade dessas funcionalidades na versão demonstrativa será document
 
 O sistema corporativo foi estruturado em componentes responsáveis pela coleta, processamento, armazenamento e apresentação das informações.
 
-1. O robô automatiza as consultas ao BI utilizando Python e Playwright.
+1. O robô automatiza as consultas ao BI da empresa utilizando Python e Playwright.
 2. Os dados coletados são processados e submetidos às regras de negócio.
 3. As informações são estruturadas e disponibilizadas para a aplicação.
 4. O SQLite mantém os registros e configurações compartilhadas.
